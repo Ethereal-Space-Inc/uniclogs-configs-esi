@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<SpaceSystem name="oresat0_5_beacon" xmlns="http://www.omg.org/spec/XTCE/20180204" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.omg.org/spec/XTCE/20180204 https://www.omg.org/spec/XTCE/20180204/SpaceSystem.xsd">
+<SpaceSystem name="orisis_beacon" xmlns="http://www.omg.org/spec/XTCE/20180204" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.omg.org/spec/XTCE/20180204 https://www.omg.org/spec/XTCE/20180204/SpaceSystem.xsd">
   <Header validationStatus="Working" classification="NotClassified" version="0.0" date="2026-06-03">
     <AuthorSet>
       <Author>PSAS (Portland State Aerospace Society)</Author>
@@ -41,6 +41,7 @@
           <Enumeration value="1" label="oresat0" />
           <Enumeration value="2" label="oresat0_5" />
           <Enumeration value="3" label="oresat1" />
+          <Enumeration value="3" label="osiris" />
           <Enumeration value="100" label="sentinel" />
         </EnumerationList>
       </EnumeratedParameterType>
